@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life — Personal Productivity &amp; Organization App</title>
+  <meta name="description" content="Life is a cross-platform personal productivity app for tasks, habits, notes, diary, calendar, finances, food, workouts, and Pomodoro — with optional cloud sync and personal Google Drive media storage." />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+    :root {
+      --bg: #071124;
+      --surface: #0e1c36;
+      --surface-2: #132548;
+      --border: rgba(255, 255, 255, 0.12);
+      --primary: #3b82f6;
+      --accent: #69f0ae;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", Arial, sans-serif;
+      background: radial-gradient(circle at top, #0f2447 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: #7dd3fc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      padding: 4px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      letter-spacing: 0.3px;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-btn {
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .nav-btn.primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .hero {
+      margin-top: 28px;
+      padding: 28px;
+      border-radius: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .hero h2 {
+      margin: 0 0 10px;
+      font-size: 1.7rem;
+    }
+    .hero p {
+      margin: 0 0 18px;
+      color: #cbd5e1;
+      max-width: 760px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 22px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: #fff;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(105, 240, 174, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(105, 240, 174, 0.35);
+      margin-bottom: 10px;
+    }
+    .ar-section {
+      direction: rtl;
+      text-align: right;
+      margin-top: 32px;
+      padding: 26px;
+      border-radius: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="logo.png" alt="Life App Logo" />
+        <div>
+          <h1>Life</h1>
+          <p>All-in-One Personal Productivity &amp; Daily Organization</p>
+        </div>
+      </div>
+      <nav>
+        <a class="nav-btn" href="#arabic">العربية</a>
+        <a class="nav-btn" href="privacy-policy.html">Privacy Policy</a>
+        <a class="nav-btn" href="terms.html">Terms of Service</a>
+        <a class="nav-btn primary" href="https://github.com/HX-9/Life_APP/releases" target="_blank" rel="noopener">Download Releases</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">Android &bull; Windows &bull; Linux</span>
+      <h2>Organize your tasks, habits, notes, diary, finances, meals, and workouts in one place.</h2>
+      <p>
+        <strong>Life</strong> is an offline-first personal productivity application built with Flutter.
+        You can use the app privately in Guest Mode on your device, or sign in with Email/Password or
+        Google Sign-In to sync your workspace across devices. You also choose where your photos and
+        documents are stored: the default Life App Cloud or your own personal Google Drive.
+      </p>
+      <div class="actions">
+        <a class="nav-btn primary" href="https://github.com/HX-9/Life_APP/releases" target="_blank" rel="noopener">Get Latest Release</a>
+        <a class="nav-btn" href="privacy-policy.html">Read Privacy Policy</a>
+        <a class="nav-btn" href="terms.html">Terms of Service</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Key Features">
+      <article class="card">
+        <h3>Tasks, Projects &amp; Habits</h3>
+        <p>Manage daily tasks, subtasks, projects, checklists, orders, and customizable habit tracking.</p>
+      </article>
+      <article class="card">
+        <h3>Sticky Notes, Diary &amp; Calendar</h3>
+        <p>Write rich notes and daily journal entries with photo attachments, templates, and calendar reminders.</p>
+      </article>
+      <article class="card">
+        <h3>Finances, Meals &amp; Workouts</h3>
+        <p>Track accounts and transactions, log meals, recipes, pantry stock, hydration, workout routines, and Pomodoro focus sessions.</p>
+      </article>
+      <article class="card">
+        <h3>Optional Google Sign-In &amp; Google Drive</h3>
+        <p>Sign in easily with Google and optionally store your app images and documents inside a dedicated <code>Life App</code> folder in your own Google Drive using the restricted <code>drive.file</code> scope.</p>
+      </article>
+    </section>
+
+    <section class="ar-section" id="arabic" lang="ar">
+      <span class="badge">تطبيق Life — الإنتاجية والتنظيم اليومي</span>
+      <h2>نظّم حياتك اليومية بالكامل في تطبيق واحد</h2>
+      <p>
+        <strong>تطبيق Life</strong> هو تطبيق شخصي متعدد المنصات (Android وWindows وLinux) يجمع المهام والمشاريع والعادات والملاحظات واليوميات والتقويم والمالية والطعام والتمارين الرياضية ومؤقت التركيز (بومودورو) في مكان واحد.
+      </p>
+      <p>
+        يمكنك استخدام التطبيق محلياً بالكامل في <strong>وضع الضيف</strong> بدون حساب، أو تسجيل الدخول بالبريد الإلكتروني أو <strong>بحساب Google</strong> لمزامنة بياناتك بين أجهزتك. كما يمنحك التطبيق حرية اختيار مكان حفظ صورك ومستنداتك: إما على <strong>سحابة التطبيق الافتراضية</strong> أو داخل مجلد <code>Life App</code> في <strong>حسابك الشخصي على Google Drive</strong> بخصوصية كاملة وبصلاحية <code>drive.file</code> المقيّدة فقط للملفات التي ينشئها التطبيق.
+      </p>
+      <div class="actions">
+        <a class="nav-btn primary" href="https://github.com/HX-9/Life_APP/releases" target="_blank" rel="noopener">تنزيل أحدث إصدار</a>
+        <a class="nav-btn" href="privacy-policy.html#arabic">سياسة الخصوصية</a>
+        <a class="nav-btn" href="terms.html#arabic">شروط الخدمة</a>
+      </div>
+    </section>
+
+    <footer>
+      <div>&copy; 2026 Life App &bull; <a href="https://github.com/HX-9/Life_APP" target="_blank" rel="noopener">GitHub Releases</a></div>
+      <div>
+        <a href="privacy-policy.html">Privacy Policy</a> &bull;
+        <a href="terms.html">Terms of Service</a> &bull;
+        <a href="https://github.com/HX-9/Life_APP/issues" target="_blank" rel="noopener">Support / Contact</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Life App</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+    :root {
+      --bg: #071124;
+      --surface: #0e1c36;
+      --border: rgba(255, 255, 255, 0.12);
+      --accent: #69f0ae;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: #7dd3fc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: #fff;
+    }
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.92rem; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      margin-bottom: 24px;
+    }
+    .panel.ar {
+      direction: rtl;
+      text-align: right;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.65rem; }
+    h2 { margin: 22px 0 8px; font-size: 1.18rem; color: #fff; }
+    p, li { color: #cbd5e1; font-size: 0.96rem; }
+    ul { padding-inline-start: 22px; }
+    .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 18px; }
+    .highlight {
+      background: rgba(105, 240, 174, 0.1);
+      border: 1px solid rgba(105, 240, 174, 0.35);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      color: #dcfce7;
+    }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="Life App" />
+        <span>Life App</span>
+      </a>
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="#arabic">النسخة العربية</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+
+    <main class="panel">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Last updated: December 15, 2026 &bull; Application: Life</div>
+
+      <p>
+        This Privacy Policy explains how the <strong>Life</strong> application ("Life", "we", "our")
+        handles your personal data, media files, and Google user data when you use our mobile and desktop apps.
+      </p>
+
+      <h2>1. Guest Mode (Offline-Only Use)</h2>
+      <p>
+        You can use Life without creating an account. In Guest Mode, all your tasks, notes, diary entries,
+        transactions, food logs, workouts, and attached images stay strictly on your local device and are
+        not uploaded to our servers or to any cloud storage.
+      </p>
+
+      <h2>2. Information We Collect When You Sign In</h2>
+      <ul>
+        <li><strong>Account Information:</strong> Email address, display name, username, and unique Firebase user ID (UID) when you sign in using Email/Password or Google Sign-In.</li>
+        <li><strong>Workspace Data:</strong> The productivity data you choose to create and sync (tasks, projects, habits, notes, diary entries, calendar events, finances, meals, workouts, Pomodoro settings, and preferences).</li>
+        <li><strong>Media &amp; Documents:</strong> Photos or documents you attach to notes, diary entries, meals, exercises, profile avatar, or custom app background.</li>
+      </ul>
+
+      <h2>3. Google Sign-In &amp; Google Drive Data Usage</h2>
+      <p>Life requests only the minimum Google OAuth permissions necessary for the features you explicitly choose:</p>
+      <ul>
+        <li><code>openid</code>, <code>email</code>, <code>profile</code>: Used only to authenticate your account with Firebase Authentication and display your account email/name inside the app.</li>
+        <li><code>https://www.googleapis.com/auth/drive.file</code> (<strong>Optional</strong>): Requested <em>only</em> if you choose "Your Google Drive" in <em>Settings &rarr; Cloud &amp; Backup</em>. This scope grants Life access strictly to files and folders that Life itself creates inside a dedicated <code>Life App</code> folder in your Google Drive. Life <strong>cannot</strong> view, read, modify, or delete any other files in your Google Drive.</li>
+      </ul>
+
+      <div class="highlight">
+        <strong>Google API Services User Data Policy — Limited Use Disclosure:</strong><br />
+        Life's use and transfer of information received from Google APIs to any other app will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+        including the Limited Use requirements. We do not sell Google user data, we do not use it for advertising,
+        and we do not use Google Workspace/Drive data to develop, improve, or train generalized AI or ML models.
+      </div>
+
+      <h2>4. How Your Data Is Stored &amp; Protected</h2>
+      <ul>
+        <li><strong>Cloud Sync:</strong> Account records and synced workspace data are stored in Google Firebase (Firebase Authentication &amp; Cloud Firestore) restricted by security rules so only the authenticated account owner can access their own data.</li>
+        <li><strong>Media Storage Choice:</strong> By default, signed-in users' media is stored in Life's default cloud storage (Cloudinary). Users may optionally switch at any time to store new photos and documents directly in their own personal Google Drive account.</li>
+        <li><strong>OAuth Tokens:</strong> Google OAuth tokens are stored locally on your device only to access your own Google Drive on your behalf, are excluded from cloud sync and local backups, and are cleared immediately upon disconnecting Drive or signing out.</li>
+      </ul>
+
+      <h2>5. Data Sharing</h2>
+      <p>
+        We do not sell, rent, or trade your personal information or Google user data to third parties.
+        Data is processed only by the infrastructure providers required to operate the features you use
+        (Firebase for authentication and database sync, Cloudinary when using default app media storage,
+        and Google Drive API when you opt in to personal Google Drive storage).
+      </p>
+
+      <h2>6. Data Retention, Disconnecting Google Drive &amp; Account Deletion</h2>
+      <ul>
+        <li><strong>Disconnect Google Drive:</strong> You can disconnect Google Drive at any time from <em>Settings &rarr; Cloud &amp; Backup</em>, or revoke access directly from <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a>.</li>
+        <li><strong>Delete Your Account:</strong> You can permanently delete your Life account and all associated cloud data directly inside the app via <em>Profile &rarr; Delete Account Permanently</em>.</li>
+        <li><strong>Local Backups:</strong> You may export or delete your local backups at any time from Settings.</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Life is a general-audience personal productivity app and is not directed to children under 13.
+        We do not knowingly collect personal information from children under 13.
+      </p>
+
+      <h2>8. Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy as the app evolves; the latest version will always be published on this page.
+        For privacy questions or support requests, please contact us via our official repository:
+        <a href="https://github.com/HX-9/Life_APP/issues" target="_blank" rel="noopener">https://github.com/HX-9/Life_APP/issues</a>.
+      </p>
+    </main>
+
+    <section class="panel ar" id="arabic" lang="ar">
+      <h1>سياسة الخصوصية</h1>
+      <div class="meta">آخر تحديث: 15 ديسمبر 2026 &bull; التطبيق: Life</div>
+
+      <p>
+        توضح هذه السياسة كيفية تعامل تطبيق <strong>Life</strong> مع بياناتك الشخصية وصورك ومستنداتك وبيانات حساب Google عند استخدامك للتطبيق على Android وWindows وLinux.
+      </p>
+
+      <h2>1. وضع الضيف (استخدام محلي بالكامل)</h2>
+      <p>
+        يمكنك استخدام التطبيق بدون إنشاء حساب؛ وفي وضع الضيف تبقى جميع بياناتك وصورك على جهازك فقط ولا يتم رفع أي بيانات إلى السيرفرات أو إلى أي خدمة سحابية.
+      </p>
+
+      <h2>2. البيانات المستخدمة عند تسجيل الدخول</h2>
+      <ul>
+        <li><strong>بيانات الحساب:</strong> البريد الإلكتروني والاسم واسم المستخدم ومعرّف الحساب في Firebase عند تسجيل الدخول بالبريد وكلمة المرور أو عبر Google.</li>
+        <li><strong>بيانات مساحة العمل:</strong> المهام، المشاريع، العادات، الملاحظات، اليوميات، التقويم، المعاملات المالية، الطعام، التمارين، وإعدادات التركيز التي تختار مزامنتها.</li>
+        <li><strong>الصور والمستندات:</strong> الصور أو المستندات التي ترفقها بالملاحظات أو اليوميات أو الطعام أو التمارين أو الصورة الشخصية أو الخلفية.</li>
+      </ul>
+
+      <h2>3. استخدام تسجيل الدخول بـ Google وGoogle Drive</h2>
+      <ul>
+        <li>صلاحيات <code>openid</code> و<code>email</code> و<code>profile</code>: تُستخدم فقط لتسجيل الدخول والتحقق من هويتك وعرض بريدك واسمك داخل التطبيق.</li>
+        <li>صلاحية <code>drive.file</code> (<strong>اختيارية بالكامل</strong>): تُطلب فقط إذا اخترت حفظ ملفاتك في <strong>Google Drive الشخصي</strong> من <em>الإعدادات &larr; السحابة والنسخ</em>. تقتصر هذه الصلاحية على الملفات التي ينشئها التطبيق نفسه داخل مجلد <code>Life App</code>، ولا يمكن للتطبيق قراءة أو تعديل أو حذف أي ملفات أخرى في حسابك على Google Drive.</li>
+      </ul>
+
+      <div class="highlight">
+        يلتزم تطبيق Life التزاماً كاملاً بسياسة بيانات مستخدمي خدمات Google API بما في ذلك متطلبات الاستخدام المحدود (Limited Use). لا نبيع بياناتك ولا نستخدمها للإعلانات ولا لتدريب نماذج الذكاء الاصطناعي.
+      </div>
+
+      <h2>4. التخزين والأمان وحذف الحساب</h2>
+      <ul>
+        <li>تُحفظ بيانات المزامنة في Firebase محمية بقواعد أمان تقصر الوصول على مالك الحساب المصادق عليه فقط.</li>
+        <li>تُحفظ الصور افتراضياً في سحابة التطبيق (Cloudinary)، ويمكنك التبديل في أي وقت لحفظ ملفاتك الجديدة في حسابك على Google Drive.</li>
+        <li>يمكنك فصل Google Drive في أي وقت من الإعدادات أو من <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">إعدادات صلاحيات حساب Google</a>.</li>
+        <li>يمكنك <strong>حذف حسابك وجميع بياناتك السحابية نهائياً</strong> من داخل التطبيق عبر <em>الملف الشخصي &larr; حذف الحساب نهائياً</em>.</li>
+      </ul>
+
+      <h2>5. التواصل والدعم</h2>
+      <p>
+        لأي استفسار يتعلق بالخصوصية أو الدعم الفني، يمكنك التواصل عبر المستودع الرسمي للتطبيق:
+        <a href="https://github.com/HX-9/Life_APP/issues" target="_blank" rel="noopener">github.com/HX-9/Life_APP/issues</a>.
+      </p>
+    </section>
+  </div>
+</body>
+</html>
